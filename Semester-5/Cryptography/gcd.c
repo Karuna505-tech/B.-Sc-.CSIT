@@ -2,7 +2,6 @@
 
 int main() {
     int a, b, remainder;
-    printf("Name: Kalyan | Roll no : 15 \n");
     printf("Enter two numbers: ");
     scanf("%d %d", &a, &b);
 
